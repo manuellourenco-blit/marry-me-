@@ -1,0 +1,6 @@
+{
+  "name": "Marry Me — Pedidos de Casamento em Portugal",
+  "description": "Planejamento editorial e exclusivo de pedidos de casamento em Lisboa, Cascais e Sintra. Direção criativa, cenários privados e fotografia documental.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
